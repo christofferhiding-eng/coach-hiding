@@ -2767,7 +2767,7 @@ const styles =
     monthDay: {
       // Seven equal columns so Monday starts at the far left and
       // Sunday stays in the seventh column instead of wrapping early.
-      width: "13.2%",
+      width: "12.5%",
       minHeight: 112,
       padding: 6,
       borderRadius: 10,
