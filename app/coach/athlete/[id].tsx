@@ -422,7 +422,7 @@ export default function CoachAthleteScreen() {
 
     try {
       const { data, error } = await supabase.rpc(
-        "get_athlete_training_rpe",
+        "get_coach_training_rpe",
         {
           p_athlete_id: id,
         }
